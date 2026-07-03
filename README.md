@@ -1,6 +1,6 @@
 # Aprendendo pytest Dia 5
 
-Projeto criado para aprender os fundamentos de testes em Python com **pytest**, usando uma calculadora simples e cotação de dólar como exemplo prático.
+Projeto criado para aprender os fundamentos de testes em Python com **pytest**, usando uma calculadora simples e cotação de dólar como exemplo prático. Ruff e black para melhoria da qualidade do código e da legibilidade.
 
 ---
 
