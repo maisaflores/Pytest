@@ -1,0 +1,41 @@
+[project]
+name = "aprendendo-pytest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.5.1",
+    "pytest>=9.1.1",
+    "pytest-mock>=3.15.1",
+    "ruff>=0.15.20",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.black]
+line-length = 88
+target-version = ["py314"]
+
+# [tool.ruff] — seção de configuração geral do ruff
+# line-length = 88 — define o tamanho máximo de uma linha de código. 
+# Se uma linha tiver mais de 88 caracteres, o ruff avisa. O 88 é o padrão do Black também — os dois precisam ter o mesmo valor para não conflitar.
+# [tool.ruff.lint] — seção específica do linter do ruff
+# select — quais tipos de problemas o ruff vai verificar. Cada letra é uma categoria:
+
+# "E" — erros de estilo (espaços, indentação)
+# "F" — erros lógicos (imports não usados, variáveis não usadas)
+# "I" — organização de imports (ordem alfabética, agrupamento)
+# "UP" — código antigo que pode ser atualizado para sintaxe moderna do Python
+
+# [tool.black] — seção de configuração do black
+# line-length = 88 — mesmo tamanho de linha do ruff, para os dois formatarem igual."""
